@@ -1,6 +1,0 @@
-{
-  "label": "priority",
-  "weighted": true,
-  "test_macro_f1": 0.677,
-  "unseen_macro_f1": 0.483
-}

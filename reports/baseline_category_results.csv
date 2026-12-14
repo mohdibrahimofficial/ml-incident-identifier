@@ -1,5 +1,0 @@
-model,cv_macro_f1,test_macro_f1,unseen_macro_f1
-Logistic Regression,1.0,1.0,0.581
-Linear SVM,1.0,1.0,0.593
-Naive Bayes,1.0,1.0,0.582
-Random Forest,0.999,0.998,0.531
