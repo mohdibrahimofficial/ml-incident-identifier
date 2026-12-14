@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Baseline models: TF-IDF word scores feed a classifier that predicts category, priority and team">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+  </defs>
+  <rect width="900" height="540" rx="14" fill="#fcfcfb" stroke="#e4e3df"/>
+  <text x="24" y="36" font-size="19" font-weight="600" fill="#0b0b0b">Baseline models – words become numbers, numbers become a label</text>
+  <text x="24" y="58" font-size="12.5" fill="#52514e">Real values from the trained models, for the ticket below.</text>
+
+  <!-- ticket -->
+  <rect x="24" y="78" width="190" height="150" rx="10" fill="#f1f0ec"/>
+  <text x="38" y="100" font-size="11" font-weight="600" fill="#8a8984" letter-spacing="1">CLEANED TICKET</text>
+  <g font-size="13" fill="#0b0b0b">
+    <text x="38" y="126">urgent: nightly payroll</text><text x="38" y="145">export job failed in hr</text>
+    <text x="38" y="164">app for multiple users</text>
+  </g>
+
+  <line x1="214" y1="153" x2="236" y2="153" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- tfidf -->
+  <rect x="238" y="78" width="300" height="236" rx="10" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.4"/>
+  <text x="252" y="100" font-size="14" font-weight="600" fill="#0b0b0b">Part 1 · TF-IDF word scores</text>
+  <text x="252" y="117" font-size="11.5" fill="#52514e">high = common here, rare in other tickets</text>
+  <!-- bars: 0.36 -> 120px -->
+  <g font-size="12" fill="#0b0b0b">
+    <text x="252" y="142">nightly payroll</text><rect x="372" y="132" width="118" height="12" rx="3" fill="#2a78d6"/><text x="496" y="143" font-size="11.5">0.36</text>
+    <text x="252" y="162">urgent nightly</text><rect x="372" y="152" width="112" height="12" rx="3" fill="#2a78d6"/><text x="490" y="163" font-size="11.5">0.34</text>
+    <text x="252" y="182">export job</text><rect x="372" y="172" width="97" height="12" rx="3" fill="#2a78d6"/><text x="475" y="183" font-size="11.5">0.29</text>
+    <text x="252" y="202">job failed</text><rect x="372" y="192" width="89" height="12" rx="3" fill="#2a78d6"/><text x="467" y="203" font-size="11.5">0.27</text>
+    <text x="252" y="222" fill="#8a8984">… 15 more …</text>
+    <text x="252" y="242">for</text><rect x="372" y="232" width="31" height="12" rx="3" fill="#2a78d6"/><text x="409" y="243" font-size="11.5">0.09</text>
+    <text x="252" y="262">app</text><rect x="372" y="252" width="31" height="12" rx="3" fill="#2a78d6"/><text x="409" y="263" font-size="11.5">0.09</text>
+    <text x="252" y="282">in</text><rect x="372" y="272" width="27" height="12" rx="3" fill="#2a78d6"/><text x="405" y="283" font-size="11.5">0.08</text>
+  </g>
+  <text x="252" y="304" font-size="11.5" fill="#52514e">single words and two-word phrases</text>
+
+  <line x1="538" y1="196" x2="560" y2="196" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- classifier -->
+  <rect x="562" y="78" width="314" height="236" rx="10" fill="#ecebfb" stroke="#6250d6" stroke-width="1.4"/>
+  <text x="576" y="100" font-size="14" font-weight="600" fill="#0b0b0b">Part 2 · Classifier</text>
+  <text x="576" y="117" font-size="11.5" fill="#52514e">learns which scores go with which label</text>
+  <g font-size="12">
+    <rect x="576" y="130" width="140" height="44" rx="8" fill="#fcfcfb" stroke="#6250d6" stroke-width="1.6"/>
+    <text x="586" y="148" font-weight="600" fill="#0b0b0b">Logistic Regr. ✓</text><text x="586" y="165" fill="#52514e">weighs each word</text>
+    <rect x="722" y="130" width="140" height="44" rx="8" fill="#fcfcfb" stroke="#b9b8b2"/>
+    <text x="732" y="148" font-weight="600" fill="#0b0b0b">Linear SVM</text><text x="732" y="165" fill="#52514e">draws boundaries</text>
+    <rect x="576" y="180" width="140" height="44" rx="8" fill="#fcfcfb" stroke="#b9b8b2"/>
+    <text x="586" y="198" font-weight="600" fill="#0b0b0b">Naive Bayes</text><text x="586" y="215" fill="#52514e">word probabilities</text>
+    <rect x="722" y="180" width="140" height="44" rx="8" fill="#fcfcfb" stroke="#b9b8b2"/>
+    <text x="732" y="198" font-weight="600" fill="#0b0b0b">Random Forest</text><text x="732" y="215" fill="#52514e">many trees vote</text>
+  </g>
+  <g font-size="11.5" fill="#52514e">
+    <text x="576" y="248">All four are compared for category.</text>
+    <text x="576" y="265">Logistic Regression (✓) is saved for the app:</text>
+    <text x="576" y="282">it gives a probability for every label,</text>
+    <text x="576" y="299">which becomes the confidence score.</text>
+  </g>
+
+  <!-- outputs -->
+  <text x="24" y="352" font-size="12" font-weight="600" fill="#8a8984" letter-spacing="1">THREE MODELS, THREE ANSWERS (bars = probability)</text>
+
+  <rect x="24" y="364" width="270" height="152" rx="10" fill="#f1f0ec"/>
+  <text x="38" y="388" font-size="14" font-weight="600" fill="#0b0b0b">Category</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="38" y="414">Batch Job Failure</text><rect x="160" y="404" width="84" height="12" rx="3" fill="#2a78d6"/><text x="250" y="415" font-weight="600">84%</text>
+    <text x="38" y="436">Data Issue</text><rect x="160" y="426" width="4" height="12" rx="2" fill="#2a78d6"/><text x="170" y="437">4%</text>
+    <text x="38" y="458">Application Error</text><rect x="160" y="448" width="4" height="12" rx="2" fill="#2a78d6"/><text x="170" y="459">4%</text>
+  </g>
+  <text x="38" y="496" font-size="11.5" fill="#52514e">plain probabilities</text>
+
+  <rect x="314" y="364" width="270" height="152" rx="10" fill="#f1f0ec"/>
+  <text x="328" y="388" font-size="14" font-weight="600" fill="#0b0b0b">Priority</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="328" y="414">P1</text><rect x="370" y="404" width="77" height="12" rx="3" fill="#2a78d6"/><text x="453" y="415" font-weight="600">77%</text>
+    <text x="328" y="436">P2</text><rect x="370" y="426" width="16" height="12" rx="3" fill="#2a78d6"/><text x="392" y="437">16%</text>
+    <text x="328" y="458">P3</text><rect x="370" y="448" width="7" height="12" rx="3" fill="#2a78d6"/><text x="383" y="459">7%</text>
+    <text x="328" y="480">P4</text><rect x="370" y="470" width="2" height="12" rx="1" fill="#2a78d6"/><text x="378" y="481">0.4%</text>
+  </g>
+  <text x="328" y="504" font-size="11.5" fill="#52514e">class weights: mistakes on rare P1 cost more</text>
+
+  <rect x="604" y="364" width="272" height="152" rx="10" fill="#f1f0ec"/>
+  <text x="618" y="388" font-size="14" font-weight="600" fill="#0b0b0b">Team – top 3</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="618" y="414">1 · App Support L2</text><rect x="752" y="404" width="80" height="12" rx="3" fill="#2a78d6"/><text x="838" y="415" font-weight="600">93%</text>
+    <text x="618" y="436">2 · App Support L1</text><rect x="752" y="426" width="4" height="12" rx="2" fill="#2a78d6"/><text x="762" y="437">4%</text>
+    <text x="618" y="458">3 · Database Team</text><rect x="752" y="448" width="2" height="12" rx="1" fill="#2a78d6"/><text x="760" y="459">1%</text>
+  </g>
+  <text x="618" y="496" font-size="11.5" fill="#52514e">the 3 most likely teams are shown</text>
+</svg>

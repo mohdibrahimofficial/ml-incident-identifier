@@ -1,0 +1,36 @@
+24,918 incidents (141,712 event rows)
+
+1) Priority share
+priority
+3 - Moderate    0.942
+4 - Low         0.031
+2 - High        0.016
+1 - Critical    0.011
+
+2) Impact x urgency -> priority
+priority               1 - Critical  2 - High  3 - Moderate  4 - Low
+impact     urgency                                                  
+1 - High   1 - High             270         0             0        0
+           2 - Medium             0       151             0        0
+2 - Medium 1 - High               0       257             0        0
+           2 - Medium             0         0         23462        0
+           3 - Low                0         0             0       27
+3 - Low    1 - High               0         0             4        0
+           2 - Medium             0         0             0       76
+           3 - Low                0         0             0      671
+
+3) Reassigned at least once: 45.6%
+   Mean reassignments: 0.94
+
+Top 10 assignment groups (share of incidents)
+assignment_group
+Group 70    0.379
+?           0.087
+Group 25    0.050
+Group 39    0.048
+Group 24    0.043
+Group 23    0.033
+Group 64    0.029
+Group 73    0.023
+Group 28    0.022
+Group 27    0.021

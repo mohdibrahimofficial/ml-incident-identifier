@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How the tickets are split into train, test and unseen-scenario test">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+  </defs>
+  <rect width="900" height="380" rx="14" fill="#fcfcfb" stroke="#e4e3df"/>
+  <text x="24" y="36" font-size="19" font-weight="600" fill="#0b0b0b">Splitting – the models are always tested on tickets they never saw</text>
+
+  <!-- step a -->
+  <text x="24" y="72" font-size="13" font-weight="600" fill="#0b0b0b">a · Remove exact duplicates</text>
+  <rect x="24" y="84" width="852" height="34" rx="6" fill="#d8d7d2"/>
+  <rect x="24" y="84" width="844" height="34" rx="6" fill="#52514e"/>
+  <text x="40" y="106" font-size="13" font-weight="600" fill="#fcfcfb">7,927 tickets kept</text>
+  <text x="24" y="136" font-size="11.5" fill="#52514e">of 8,000 generated – only 73 were exact repeats</text>
+
+  <!-- step b: proportional bar, 852px = 7927 -->
+  <text x="24" y="172" font-size="13" font-weight="600" fill="#0b0b0b">b · Hold back one whole scenario per category, then split the rest 80 / 20</text>
+  <!-- train 5635 -> 606px ; test 1409 -> 151px ; unseen 883 -> 95px ; with 2px gaps -->
+  <rect x="24" y="186" width="604" height="48" rx="6" fill="#2a78d6"/>
+  <rect x="630" y="186" width="149" height="48" rx="6" fill="#eb6834"/>
+  <rect x="781" y="186" width="95" height="48" rx="6" fill="#1baf7a"/>
+  <text x="40" y="215" font-size="14" font-weight="600" fill="#fcfcfb">Train · 5,635</text>
+  <text x="640" y="215" font-size="14" font-weight="600" fill="#0b0b0b">Test · 1,409</text>
+  <text x="789" y="215" font-size="13" font-weight="600" fill="#0b0b0b">Unseen · 883</text>
+
+  <!-- explanations -->
+  <g font-size="12">
+    <rect x="24" y="252" width="270" height="104" rx="10" fill="#e8f1fc"/>
+    <text x="40" y="276" font-weight="600" fill="#0b0b0b">Train – the textbook</text>
+    <text x="40" y="296" fill="#52514e">what the models learn from</text>
+    <text x="40" y="314" fill="#52514e">(8 of 9 scenarios per category)</text>
+
+    <rect x="314" y="252" width="270" height="104" rx="10" fill="#fdeee7"/>
+    <text x="330" y="276" font-weight="600" fill="#0b0b0b">Test – the normal exam</text>
+    <text x="330" y="296" fill="#52514e">new tickets, but from scenarios</text>
+    <text x="330" y="314" fill="#52514e">seen in training</text>
+    <text x="330" y="332" fill="#52514e">same category mix (stratified)</text>
+
+    <rect x="604" y="252" width="272" height="104" rx="10" fill="#e4f6ef"/>
+    <text x="620" y="276" font-weight="600" fill="#0b0b0b">Unseen – the hard exam</text>
+    <text x="620" y="296" fill="#52514e">a whole problem type (all its</text>
+    <text x="620" y="314" fill="#52514e">wordings) never shown in training:</text>
+    <text x="620" y="332" fill="#52514e">tests meaning, not memory</text>
+  </g>
+</svg>

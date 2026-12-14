@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="DistilBERT fine-tuning: a pre-trained language model gets a short course on our tickets">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+  </defs>
+  <rect width="900" height="400" rx="14" fill="#fcfcfb" stroke="#e4e3df"/>
+  <text x="24" y="36" font-size="19" font-weight="600" fill="#0b0b0b">DistilBERT – a model that already reads English, given a short extra course</text>
+
+  <!-- stage 1 -->
+  <rect x="24" y="66" width="250" height="170" rx="12" fill="#f1f0ec"/>
+  <text x="40" y="92" font-size="11" font-weight="600" fill="#8a8984" letter-spacing="1">BEFORE – READY-MADE</text>
+  <g fill="#b9b8b2"><rect x="40" y="108" width="34" height="46" rx="3"/><rect x="78" y="104" width="34" height="50" rx="3"/><rect x="116" y="110" width="34" height="44" rx="3"/><rect x="154" y="102" width="34" height="52" rx="3"/></g>
+  <text x="40" y="180" font-size="14" font-weight="600" fill="#0b0b0b">distilbert-base-uncased</text>
+  <text x="40" y="200" font-size="12" fill="#52514e">has read a huge amount of English;</text>
+  <text x="40" y="217" font-size="12" fill="#52514e">understands words in context</text>
+
+  <line x1="274" y1="151" x2="302" y2="151" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- stage 2 -->
+  <rect x="304" y="66" width="320" height="170" rx="12" fill="#fdeee7" stroke="#eb6834" stroke-width="1.6"/>
+  <text x="320" y="92" font-size="11" font-weight="600" fill="#8a8984" letter-spacing="1">FINE-TUNING – ON A GPU</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="320" y="116">• each label gets a number (Database Error → 3)</text>
+    <text x="320" y="138">• text split into word pieces (max 128)</text>
+    <text x="320" y="160">• reads the training tickets up to 4 times</text>
+    <text x="320" y="182">• small steps, so it keeps its English</text>
+    <text x="320" y="204">• mini-exam after every pass; stops early</text>
+    <text x="330" y="222">  when the score stops improving</text>
+  </g>
+
+  <line x1="624" y1="151" x2="652" y2="151" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- stage 3 -->
+  <rect x="654" y="66" width="222" height="170" rx="12" fill="#e4f6ef" stroke="#1baf7a" stroke-width="1.6"/>
+  <text x="670" y="92" font-size="11" font-weight="600" fill="#8a8984" letter-spacing="1">AFTER – SAVED</text>
+  <text x="670" y="118" font-size="14" font-weight="600" fill="#0b0b0b">Our ticket expert</text>
+  <g font-size="12" fill="#52514e">
+    <text x="670" y="140">models/distilbert_category</text>
+    <text x="670" y="158">models/distilbert_priority</text>
+    <text x="670" y="186">~250 MB each, so they stay</text>
+    <text x="670" y="203">out of GitHub</text>
+  </g>
+
+  <!-- the course: train/validation -->
+  <text x="24" y="272" font-size="12" font-weight="600" fill="#8a8984" letter-spacing="1">WHERE THE COURSE MATERIAL COMES FROM</text>
+  <!-- 5635 train: 90% -> 5071, 10% -> 564 ; width 852 -->
+  <rect x="24" y="284" width="765" height="34" rx="6" fill="#2a78d6"/>
+  <rect x="791" y="284" width="85" height="34" rx="6" fill="#eb6834"/>
+  <text x="40" y="306" font-size="13" font-weight="600" fill="#fcfcfb">90% of the training tickets – the lessons</text>
+  <text x="799" y="306" font-size="12" font-weight="600" fill="#0b0b0b">10% check</text>
+  <text x="24" y="340" font-size="11.5" fill="#52514e">The 10% "validation" set is the mini-exam taken after every pass, so the best version is kept and memorising is avoided.</text>
+
+  <g font-size="12" fill="#0b0b0b">
+    <rect x="24" y="352" width="420" height="32" rx="8" fill="#f1f0ec"/>
+    <text x="38" y="373">Laptop GPU (RTX 3050): category model trained in ~41 s</text>
+    <rect x="456" y="352" width="420" height="32" rx="8" fill="#f1f0ec"/>
+    <text x="470" y="373">Same code as a Google Colab notebook (free T4 GPU)</text>
+  </g>
+</svg>

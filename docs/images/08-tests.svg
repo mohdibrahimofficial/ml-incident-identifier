@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Four tests of growing difficulty">
+  <rect width="900" height="330" rx="14" fill="#fcfcfb" stroke="#e4e3df"/>
+  <text x="24" y="36" font-size="19" font-weight="600" fill="#0b0b0b">Four tests, from easy to hard</text>
+  <text x="24" y="58" font-size="12.5" fill="#52514e">Like exams: the harder the exam, the more honest the grade.</text>
+
+  <!-- staircase -->
+  <g>
+    <rect x="24" y="230" width="200" height="76" rx="10" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.4"/>
+    <rect x="236" y="190" width="200" height="116" rx="10" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.4"/>
+    <rect x="448" y="140" width="200" height="166" rx="10" fill="#fdeee7" stroke="#eb6834" stroke-width="1.4"/>
+    <rect x="660" y="82" width="216" height="224" rx="10" fill="#fcfcfb" stroke="#b9b8b2" stroke-dasharray="5 4"/>
+  </g>
+  <g font-size="14" font-weight="600" fill="#0b0b0b">
+    <text x="38" y="254">1 · Normal test</text>
+    <text x="250" y="214">2 · Unseen scenarios</text>
+    <text x="462" y="164">3 · Real tickets</text>
+    <text x="674" y="106">4 · Human check</text>
+  </g>
+  <g font-size="12" fill="#52514e">
+    <text x="38" y="274">1,409 new tickets from</text><text x="38" y="290">scenarios seen in training</text>
+    <text x="250" y="234">883 tickets of a problem</text><text x="250" y="250">type never seen in training</text>
+    <text x="250" y="278">tests understanding,</text><text x="250" y="294">not memory</text>
+    <text x="462" y="184">Zenodo · written by real users</text><text x="462" y="200">1,039 of 2,229 tickets whose</text><text x="462" y="216">categories clearly match ours</text>
+    <text x="462" y="244">Active Directory, Fileservice</text><text x="462" y="260">  → Login/Access</text><text x="462" y="276">Software → Application Error</text>
+    <text x="674" y="126">~50 real tickets: for each of</text><text x="674" y="142">the 5 suggested past fixes,</text><text x="674" y="158">a person marks useful (1)</text><text x="674" y="174">or not useful (0)</text>
+    <text x="674" y="202">done by hand in a</text><text x="674" y="218">spreadsheet – Week 11</text>
+  </g>
+  <text x="24" y="90" font-size="12" font-weight="600" fill="#8a8984" letter-spacing="1">HARDER →</text>
+  <line x1="94" y1="86" x2="640" y2="86" stroke="#d8d7d2" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Where each part runs: laptop, Google Colab, GitHub, Streamlit">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+  </defs>
+  <rect width="900" height="330" rx="14" fill="#fcfcfb" stroke="#e4e3df"/>
+  <text x="24" y="36" font-size="19" font-weight="600" fill="#0b0b0b">Where each part runs – all free</text>
+
+  <!-- laptop -->
+  <rect x="24" y="64" width="330" height="236" rx="12" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.6"/>
+  <rect x="44" y="84" width="96" height="62" rx="4" fill="#fcfcfb" stroke="#2a78d6" stroke-width="1.6"/>
+  <path d="M34,146 H150 L142,156 H42 z" fill="#2a78d6"/>
+  <text x="160" y="100" font-size="16" font-weight="600" fill="#0b0b0b">Laptop</text>
+  <text x="160" y="119" font-size="12" fill="#52514e">VS Code · Python 3.12</text>
+  <text x="160" y="135" font-size="12" fill="#52514e">private "box" of libraries</text>
+  <text x="160" y="151" font-size="12" fill="#52514e">(virtual environment)</text>
+  <g font-size="12.5" fill="#0b0b0b">
+    <text x="44" y="188">✓ download and explore data</text>
+    <text x="44" y="210">✓ create synthetic tickets</text>
+    <text x="44" y="232">✓ clean, split, baseline models</text>
+    <text x="44" y="254">✓ similar-incident search</text>
+    <text x="44" y="276">✓ DistilBERT on the laptop GPU (RTX 3050)</text>
+  </g>
+
+  <!-- colab -->
+  <rect x="378" y="64" width="240" height="110" rx="12" fill="#fdeee7" stroke="#eb6834" stroke-width="1.6"/>
+  <text x="398" y="94" font-size="16" font-weight="600" fill="#0b0b0b">Google Colab</text>
+  <text x="398" y="114" font-size="12" fill="#52514e">free T4 GPU in the browser</text>
+  <text x="398" y="138" font-size="12.5" fill="#0b0b0b">✓ DistilBERT training notebook</text>
+  <text x="398" y="158" font-size="12" fill="#52514e">saves to Google Drive</text>
+
+  <!-- github -->
+  <rect x="378" y="190" width="240" height="110" rx="12" fill="#f1f0ec" stroke="#b9b8b2"/>
+  <text x="398" y="220" font-size="16" font-weight="600" fill="#0b0b0b">GitHub</text>
+  <text x="398" y="240" font-size="12" fill="#52514e">keeps every version of the code</text>
+  <text x="398" y="264" font-size="12.5" fill="#0b0b0b">✓ easy for examiners to review</text>
+  <text x="398" y="284" font-size="12" fill="#52514e">large models stay out (&gt;100 MB)</text>
+
+  <!-- streamlit -->
+  <rect x="642" y="64" width="234" height="236" rx="12" fill="#e4f6ef" stroke="#1baf7a" stroke-width="1.6"/>
+  <rect x="662" y="84" width="194" height="92" rx="6" fill="#fcfcfb" stroke="#1baf7a"/>
+  <rect x="662" y="84" width="194" height="16" rx="6" fill="#1baf7a"/>
+  <rect x="674" y="112" width="120" height="8" rx="4" fill="#d8d7d2"/>
+  <rect x="674" y="128" width="160" height="8" rx="4" fill="#d8d7d2"/>
+  <rect x="674" y="148" width="60" height="16" rx="4" fill="#0b0b0b"/>
+  <text x="662" y="200" font-size="16" font-weight="600" fill="#0b0b0b">Streamlit</text>
+  <text x="662" y="220" font-size="12" fill="#52514e">turns a Python file into a</text>
+  <text x="662" y="236" font-size="12" fill="#52514e">web page – no web coding</text>
+  <text x="662" y="262" font-size="12.5" fill="#0b0b0b">✓ the analyst screen</text>
+  <text x="662" y="282" font-size="12" fill="#52514e">localhost:8501 or a share link</text>
+</svg>

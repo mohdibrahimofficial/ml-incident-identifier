@@ -1,0 +1,15 @@
+model,task,test_set,macro_f1,P1_recall,top1_acc,top3_acc,precision_at_5
+TF-IDF + LR,category,normal test,1.0,,,,
+TF-IDF + LR,category,unseen-scenario test,0.581,,,,
+TF-IDF + LR (balanced),priority,normal test,0.553,0.721,,,
+TF-IDF + LR,team,normal test,,,0.937,0.999,
+TF-IDF + LR (balanced),priority,unseen-scenario test,0.423,0.667,,,
+TF-IDF + LR,team,unseen-scenario test,,,0.643,0.958,
+DistilBERT,category,normal test,0.999,,,,
+DistilBERT,category,unseen-scenario test,0.562,,,,
+DistilBERT (weighted),priority,normal test,0.677,,,,
+DistilBERT (weighted),priority,unseen-scenario test,0.483,,,,
+Sentence-BERT,"similar (P@5, same fix)",normal test,,,,,0.858
+Sentence-BERT,"similar (P@5, same fix)",unseen-scenario test,,,,,0.0
+Sentence-BERT,"similar (P@5, same category)",unseen-scenario test,,,,,0.539
+TF-IDF + LR,category,Zenodo real tickets,0.55,,,,

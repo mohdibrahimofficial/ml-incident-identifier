@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="How one synthetic ticket is built in four layers">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker>
+  </defs>
+  <rect width="900" height="480" rx="14" fill="#fcfcfb" stroke="#e4e3df"/>
+  <text x="24" y="36" font-size="19" font-weight="600" fill="#0b0b0b">How one synthetic ticket is built – four layers</text>
+  <text x="24" y="58" font-size="12.5" fill="#52514e">Real ticket INC100072 from the generated dataset, followed from left to right.</text>
+
+  <!-- card 1 -->
+  <rect x="24" y="78" width="196" height="262" rx="12" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.6"/>
+  <circle cx="48" cy="104" r="13" fill="#2a78d6"/><text x="48" y="109" font-size="13" font-weight="600" fill="#fcfcfb" text-anchor="middle">1</text>
+  <text x="70" y="109" font-size="15" font-weight="600" fill="#0b0b0b">Scenario</text>
+  <text x="40" y="136" font-size="11.5" fill="#52514e">a real support problem</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="40" y="166" font-weight="600">Category</text><text x="40" y="183">Batch Job Failure</text>
+    <text x="40" y="210" font-weight="600">Usual team</text><text x="40" y="227">App Support L2</text>
+    <text x="40" y="254" font-weight="600">Base impact</text><text x="40" y="271">High</text>
+    <text x="40" y="298" font-weight="600">Known fix</text>
+  </g>
+  <g font-size="11.5" fill="#52514e"><text x="40" y="315">Restarted job after clearing</text><text x="40" y="330">lock file; completed OK.</text></g>
+
+  <line x1="220" y1="209" x2="238" y2="209" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- card 2 -->
+  <rect x="240" y="78" width="196" height="262" rx="12" fill="#ecebfb" stroke="#6250d6" stroke-width="1.6"/>
+  <circle cx="264" cy="104" r="13" fill="#6250d6"/><text x="264" y="109" font-size="13" font-weight="600" fill="#fcfcfb" text-anchor="middle">2</text>
+  <text x="286" y="109" font-size="15" font-weight="600" fill="#0b0b0b">Template</text>
+  <text x="256" y="136" font-size="11.5" fill="#52514e">one of 4 wordings, with blanks</text>
+  <rect x="254" y="148" width="168" height="58" rx="6" fill="#fcfcfb" stroke="#6250d6"/>
+  <g font-size="12" fill="#0b0b0b" font-family="Consolas, Menlo, monospace">
+    <text x="264" y="168">Nightly {job} job</text><text x="264" y="184">failed in {app},</text><text x="264" y="200">status ABORTED</text>
+  </g>
+  <text x="256" y="232" font-size="11.5" fill="#52514e">blanks filled at random:</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="256" y="252">{job} → nightly backup</text>
+    <text x="256" y="270">{app} → Ticket booking app</text>
+  </g>
+  <g font-size="11.5" fill="#52514e"><text x="256" y="300">16 apps · 12 jobs · 8 sites</text><text x="256" y="316">and more blanks</text></g>
+
+  <line x1="436" y1="209" x2="454" y2="209" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- card 3 -->
+  <rect x="456" y="78" width="196" height="262" rx="12" fill="#fdeee7" stroke="#eb6834" stroke-width="1.6"/>
+  <circle cx="480" cy="104" r="13" fill="#eb6834"/><text x="480" y="109" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">3</text>
+  <text x="502" y="109" font-size="15" font-weight="600" fill="#0b0b0b">Variation</text>
+  <text x="472" y="136" font-size="11.5" fill="#52514e">sound like a real, rushed user</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="472" y="164">start: <tspan font-weight="600">"URGENT - "</tspan></text>
+    <text x="472" y="184">end: <tspan font-weight="600">" for all users in {site}"</tspan></text>
+    <text x="472" y="204">typo: 15% chance</text>
+  </g>
+  <rect x="470" y="220" width="168" height="94" rx="6" fill="#fcfcfb" stroke="#eb6834"/>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="480" y="240">URGENT - Nightly nightly</text><text x="480" y="257">backup job failed in Ticket</text>
+    <text x="480" y="274">booking app, status</text><text x="480" y="291">ABORTED for all users in</text><text x="480" y="308">Pune</text>
+  </g>
+  <text x="472" y="332" font-size="11.5" fill="#52514e">the finished ticket text</text>
+
+  <line x1="652" y1="209" x2="670" y2="209" stroke="#52514e" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- card 4 -->
+  <rect x="672" y="78" width="204" height="262" rx="12" fill="#e4f6ef" stroke="#1baf7a" stroke-width="1.6"/>
+  <circle cx="696" cy="104" r="13" fill="#1baf7a"/><text x="696" y="109" font-size="13" font-weight="600" fill="#0b0b0b" text-anchor="middle">4</text>
+  <text x="718" y="109" font-size="15" font-weight="600" fill="#0b0b0b">Labels</text>
+  <text x="688" y="136" font-size="11.5" fill="#52514e">judged from clues, like an analyst</text>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="688" y="162">"all users" → impact up</text>
+    <text x="688" y="180" fill="#52514e">(already High, stays High)</text>
+    <text x="688" y="202">"URGENT" → urgency High</text>
+    <text x="688" y="224">ITIL table → <tspan font-weight="600">P1</tspan></text>
+  </g>
+  <rect x="686" y="234" width="176" height="60" rx="6" fill="#fcfcfb" stroke="#1baf7a"/>
+  <g font-size="12" fill="#0b0b0b">
+    <text x="696" y="252">Batch Job Failure · P1</text>
+    <text x="696" y="269">App Support L2</text>
+    <text x="696" y="286">+ fix + template id</text>
+  </g>
+  <text x="688" y="314" font-size="11.5" fill="#52514e">10% random noise: analysts</text>
+  <text x="688" y="329" font-size="11.5" fill="#52514e">don't always agree</text>
+
+  <!-- volume strip -->
+  <rect x="24" y="362" width="852" height="96" rx="12" fill="#f1f0ec"/>
+  <g text-anchor="middle">
+    <text x="104" y="404" font-size="30" font-weight="600" fill="#0b0b0b">7</text><text x="104" y="426" font-size="12" fill="#52514e">categories</text>
+    <text x="178" y="404" font-size="22" fill="#8a8984">×</text>
+    <text x="252" y="404" font-size="30" font-weight="600" fill="#0b0b0b">9</text><text x="252" y="426" font-size="12" fill="#52514e">scenarios each</text>
+    <text x="326" y="404" font-size="22" fill="#8a8984">×</text>
+    <text x="400" y="404" font-size="30" font-weight="600" fill="#0b0b0b">4</text><text x="400" y="426" font-size="12" fill="#52514e">wordings each</text>
+    <text x="474" y="404" font-size="22" fill="#8a8984">=</text>
+    <text x="548" y="404" font-size="30" font-weight="600" fill="#0b0b0b">252</text><text x="548" y="426" font-size="12" fill="#52514e">wordings</text>
+    <text x="622" y="404" font-size="22" fill="#8a8984">→</text>
+    <text x="720" y="404" font-size="30" font-weight="600" fill="#0b0b0b">8,000</text><text x="720" y="426" font-size="12" fill="#52514e">labelled tickets</text>
+  </g>
+  <text x="450" y="449" font-size="11.5" fill="#52514e" text-anchor="middle">Fixed random seed (42): anyone who runs the generator gets exactly the same 8,000 tickets.</text>
+</svg>
