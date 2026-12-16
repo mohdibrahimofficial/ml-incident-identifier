@@ -4,13 +4,11 @@ An assistant for application-support analysts. For a new incident ticket it will
 
 It is trained on a labelled **synthetic** application-support dataset whose rules come from a real ServiceNow log (UCI). It is tested on held-out synthetic scenarios and on **real** IT tickets (Zenodo). No company data is used. All tools are free.
 
-The full step-by-step design is in [Implementation Guide – AI Incident Ticket Classification.md](Implementation%20Guide%20–%20AI%20Incident%20Ticket%20Classification.md).
-
 ## Progress: Weeks 1–4
 
 | Week | Work | Files |
 | --- | --- | --- |
-| 1–2 | Requirements, design, environment setup | `requirements.txt`, design guides |
+| 1–2 | Requirements, design, environment setup | `requirements.txt` |
 | 3 | Public data downloaded; real UCI patterns studied | `src/download_data.py`, `src/explore_uci.py`, `reports/uci_stats.txt` |
 | 3–4 | Synthetic dataset generated | `src/generate_synthetic.py`, `data/synthetic/synthetic_incidents.csv` |
 | 4 | Text cleaned, PII masked, data split | `src/clean.py`, `src/split.py`, `data/processed/*.csv` |
